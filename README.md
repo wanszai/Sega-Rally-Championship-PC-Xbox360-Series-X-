@@ -1,4 +1,6 @@
-# Sega Rally Championship Emulation Wrapper
+# PLEASE USE NEW VERSION https://github.com/wanszai/Sega-Rally-Championship-1995 
+
+Sega Rally Championship Emulation Wrapper
 
 **PC - Xbox 360 - Xbox Series X**
 
